@@ -20,6 +20,7 @@ void setup() {
 }
 
 void loop() {
+  lcd.clear();
   humidity = HT.readHumidity();
   tempC = HT.readTemperature();
 
